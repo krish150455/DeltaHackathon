@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "393202044303",
+    "project_id": "dteams-93233",
+    "storage_bucket": "dteams-93233.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393202044303:android:c0bb51db390d60ef6a0ffa",
+        "android_client_info": {
+          "package_name": "com.example.deltahackathon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5ncWlD0L9WgqgbNNTrStmzfzHvTZfa_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
